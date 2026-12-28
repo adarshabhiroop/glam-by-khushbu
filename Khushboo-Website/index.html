@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glam By Khushbu | Luxury Bridal & Party Makeup in Siwan, Bihar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="brand-wrap">
+        <img src="images/logo.png.jpeg" alt="Logo" class="nav-logo" />
+        <div>
+          <div id="nav-brand">Glam By KHUSHBU</div>
+          <div id="nav-city">BRIDAL ATELIER • SIWAN, BIHAR</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#lookbook">Portfolio</a>
+        <!-- <a href="#transformation">Before & After</a> -->
+        <!-- <a href="#reels">Reels</a> -->
+        <a href="#booking">Pricing</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <a href="#booking" class="btn-top">Book Now →</a>
+    </div>
+  </nav>
+<div class="fixed-watermark"> 💕GLAM BY KHUSHBU💕</div>
+  <main>
+    <!-- 1. Editorial Arch Hero -->
+    <section class="hero-box">
+      <div class="hero-left">
+        <div class="bg-monogram">K</div>
+        <span class="badge">✦ Signature Artistry • Verified Doorstep Vanity</span>
+        <h2 id="hero-title">Glam By Khushbu</h2>
+        <p id="hero-quote" class="hero-quote">“Timeless bridal elegance, skin-like HD radiance & doorstep vanity service across Siwan, Bihar.”</p>
+        <p id="hero-tagline">Royal Bridal • Engagement • Tilak • Haldi • Reception • Party Glam</p>
+
+        <div class="hero-btns">
+          <a href="#booking" class="btn-champagne">Explore Pricing →</a>
+          <a id="insta-profile-btn" href="#" target="_blank" class="btn-dark-outline">Instagram →</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-arch-card">
+          <img id="hero-portrait" src="images/logo.png" alt="Khushboo Bridal Studio" />
+        </div>
+        <div class="floating-location">
+          📍<strong>Siwan, Bihar</strong>
+                </div>
+      </div>
+    </section>
+
+    <!-- 2. Artist's Creed & Signature Pillars -->
+    <section>
+      <div id="pillars-container" class="pillars-grid"></div>
+
+      <div class="creed-box">
+        <span class="eyebrow">The Artist's Philosophy</span>
+        <p class="creed-quote">“You are already beautiful. Makeup simply brings your radiance forward.”</p>
+        <p class="creed-text">Every look is customized around your skin tone, facial features, and wedding lighting—so what everyone remembers is you, glowing effortlessly.</p>
+      </div>
+    </section>
+
+    <!-- 3. Couture Portfolio Archive -->
+    <section id="lookbook">
+      <div class="sec-center">
+        <span class="eyebrow">Couture Archive</span>
+        <h3>Signature Lookbook</h3>
+        <p class="sec-sub">Real brides, real stories, real radiance. Filter transformations by celebration.</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active" onclick="filterPortfolio('all', this)">All Looks</button>
+        <button class="filter-btn" onclick="filterPortfolio('bridal', this)">Bridal</button>
+        <button class="filter-btn" onclick="filterPortfolio('engagement', this)">Engagement</button>
+        <button class="filter-btn" onclick="filterPortfolio('party', this)">Party Glam</button>
+      </div>
+
+      <div id="portfolio-container" class="portfolio-grid"></div>
+    </section>
+
+    <!-- 4. Before & After Transformation Slider -->
+    <section id="transformation">
+      <div class="sec-center">
+        <span class="eyebrow">HD Skin Finish</span>
+        <h3>Before & After Transformations</h3>
+        <p class="sec-sub">Slide left or right to compare bare skin against waterproof HD bridal artistry</p>
+      </div>
+
+      <div class="slider-box">
+        <div id="after-wrapper">
+          <img id="img-after" src="" alt="" />
+          <span class="tag-after">FINAL GLAM</span>
+        </div>
+
+        <div id="before-wrapper">
+          <img id="img-before" src="" alt="" />
+          <span class="tag-before">BARE SKIN</span>
+        </div>
+
+        <div id="slider-line">
+          <div class="slider-handle">↔</div>
+        </div>
+        <input id="slider-range" type="range" min="0" max="100" value="50" />
+      </div>
+    </section>
+
+    <!-- 5. Behind The Brush (Reels Showcase) -->
+    <section id="reels">
+      <div class="sec-center">
+        <span class="eyebrow">Behind The Brush</span>
+        <h3>See The Transformation</h3>
+        <p class="sec-sub">Authentic bridal & party reels captured in Siwan, Bihar—tap any card to watch on Instagram</p>
+      </div>
+
+      <div id="reels-container" class="reels-grid"></div>
+    </section>
+
+    <!-- 6. Verified Bride Reviews -->
+    <section>
+      <div class="sec-center">
+        <span class="eyebrow">Words of Grace</span>
+        <h3>Real Brides. Real Radiance.</h3>
+        <p class="sec-sub">Firsthand experiences from our cherished clients across Siwan</p>
+      </div>
+
+      <div id="reviews-container" class="reviews-grid"></div>
+    </section>
+<!-- Client Reviews & Live Submission Form -->
+<section id="reviews">
+  <div class="sec-center">
+    <span class="eyebrow">Client Love</span>
+    <h3>Real Clients. Real Radiance.</h3>
+    <p class="sec-sub">Experiences shared by our clients across Siwan</p>
+  </div>
+
+  <!-- Live Reviews Display Grid -->
+  <div id="reviews-container" class="reviews-grid"></div>
+
+  <!-- Submit Review Form -->
+  <div class="review-form-box">
+    <h4 class="serif" style="font-size: 26px; color: #fff; margin-bottom: 4px;">Share Your Experience</h4>
+    <p style="font-size: 12.5px; color: #b5a1a6; margin-bottom: 18px;">Had your makeover with Glam By Khushbu? Leave your feedback below!</p>
+
+    <form id="review-form" onsubmit="submitClientReview(event)">
+      <div class="form-row">
+        <input type="text" id="rev-name" placeholder="Your Full Name (e.g. Priya Kumari)" required />
+        <select id="rev-event" required>
+          <option value="Bridal Makeover • Siwan">Bridal Makeover</option>
+          <option value="Engagement / Tilak • Siwan">Engagement / Tilak</option>
+          <option value="Party Makeup • Siwan">Party Makeup</option>
+        </select>
+      </div>
+
+      <div class="star-select">
+        <label>Your Rating:</label>
+        <select id="rev-rating">
+          <option value="5">★★★★★ (5.0 - Loved it!)</option>
+          <option value="4">★★★★☆ (4.0 - Great)</option>
+          <option value="3">★★★☆☆ (3.0 - Good)</option>
+        </select>
+      </div>
+
+      <textarea id="rev-text" rows="3" placeholder="Write a few words about your makeup look & experience..." required></textarea>
+
+      <button type="submit" id="rev-submit-btn" class="btn-champagne" style="border:none; cursor:pointer; width:100%;">
+        ✦ Post My Review
+      </button>
+      <p id="rev-status" style="display:none; color:#6ee7b7; font-size:12px; margin-top:10px; text-align:center;">
+        ✓ Thank you! Your review is now live on the page.
+      </p>
+    </form>
+  </div>
+</section>
+    <!-- 7. Transparent Couture Pricing -->
+    <section id="booking">
+      <div class="sec-center">
+        <span class="eyebrow">Services & Pricing</span>
+        <h3>Transparent Couture Packages</h3>
+        <p class="sec-sub">Select your preferred makeover package and event date to inquire directly on Instagram DM</p>
+      </div>
+
+      <div id="packages-container" class="pricing-grid"></div>
+
+      <div class="booking-bar">
+        <div class="date-box">
+          <label>📅 Auspicious Event Date</label>
+          <input id="event-date" type="date" />
+        </div>
+        <button type="button" onclick="bookOnInstagram()" class="btn-insta-book">
+          📩 Enquire & Book on Instagram DM →
+        </button>
+        <p id="copy-status">✓ Package details copied! Paste & send in the Instagram DM window.</p>
+      </div>
+    </section>
+
+    <!-- 8. FAQs -->
+    <section id="faq">
+      <div class="sec-center">
+        <span class="eyebrow">Client Information</span>
+        <h3>Frequently Asked Questions</h3>
+      </div>
+      <div id="faq-container"></div>
+    </section>
+
+    <footer>
+      <p id="footer-text">Glam By Khushbu • Luxury Bridal & Party Makeup Atelier in Siwan, Bihar</p>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
